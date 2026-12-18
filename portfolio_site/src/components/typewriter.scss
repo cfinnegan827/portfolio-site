@@ -1,0 +1,26 @@
+.typewriter-text {
+    display: inline-block;
+    // font-size: 2rem;
+    font-weight: bold;
+    // color: black;
+    border-right: 3px solid #333;
+    padding-right: 5px;
+}
+
+@keyframes blink {
+    0% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: #333;
+    }
+
+    100% {
+        border-color: transparent;
+    }
+}
+
+.typewriter-text {
+    animation: blink 0.75s step-end infinite;
+}

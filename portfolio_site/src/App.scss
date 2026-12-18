@@ -5,6 +5,7 @@ body,
     padding: 0;
     width: 100%;
     height: 100%;
+    overflow-x: clip;
     background-color: #d5d7d5;
     color: #132c53;
 }
@@ -26,5 +27,52 @@ body,
 }
 
 .intro {
-    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    .name{
+        display: flex;
+        .left {
+            justify-content: flex-end;
+            text-align: right;
+            width: 20vw;
+            margin-right: 1rem;
+        }
+        .right{
+            width: 80vw;
+        }
+    }
+
+    .about{
+        width: 100%;
+        text-align: center;
+        white-space: pre-line;
+        display: flex;
+        // flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        .experience, .contact{
+            width: 45%;
+            border: 3px dashed #132c53;
+            border-radius: 3rem;
+            padding: 0.5rem;
+        }
+        @media (max-width: 800px){
+            flex-direction: column;
+            .experience, .contact{
+                width: 80%;
+                border: 3px dashed #132c53;
+                border-radius: 5rem;
+            }
+        }
+
+        h3{
+            text-decoration: underline;
+        }
+    }
+    h1 {
+        font-size: clamp(1.5rem, 3vw + 1rem, 10rem);
+    }
 }

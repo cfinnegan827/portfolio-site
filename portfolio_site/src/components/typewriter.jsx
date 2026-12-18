@@ -1,7 +1,8 @@
-import React, { useState, useEffect } from 'react';
+//App.js
 
-// code used from the geeksforgeeks website
-// https://www.geeksforgeeks.org/reactjs/how-to-create-typewriter-effect-in-reactjs/
+import React, { useState, useEffect } from 'react';
+import './typewriter.scss';
+
 const TypewriterEffect = ({ text, speed }) => {
     const [displayedText, setDisplayedText] = useState('');
     const [index, setIndex] = useState(0);
